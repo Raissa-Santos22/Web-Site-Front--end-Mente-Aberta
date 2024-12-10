@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fazer parte da Mente Aberta</title>
+    <link rel="shortcut icon" href="/Imagens/Cópia de Logo.ico.png" type="image/x-icon">
+    <link rel="stylesheet" href="candidatura.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+             <img class="logoo"  src="/Imagens/log (1).png" alt="">
+             <header>
+                <button id="botao-menu">☰</button>
+              </header>
+            <nav id="menu-lateral" class="fechado">
+                <button id="fechar-menu">✖</button>
+                <ul>
+                    <li><a href="/home.html">Home</a></li>
+                    <li><a href="/psicologos.html">Procurar psicólogo</a></li>
+                    <li><a href="/como funciona.html">Como funciona</a></li>
+                    <li><a href="/suporte.html">Contato</a></li>
+                    <li><a href="/artigos.html">Blog</a></li>
+                    <li><a href="/terapia.html">Sobre terapia online</a></li>
+                    <li><a href="/quem somos.html">Quem somos</a></li>
+                    <li><a href="/ajuda.html">Ajuda para...</a></li>
+                    <li><a href="/psicoterpia.html">O que um psicólogo faz?</a></li>
+                  </ul>
+              </nav>
+              <script src="menu.js"></script>
+              <link rel="stylesheet" href="menu estilo.css">
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#quem-somos">Quem Somos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="titulo">
+        <h1>Passo a passo para o psicólogo fazer parte da Mente Aberta</h1>
+    </div>
+
+    <div class="container">
+        <div class="passos">
+          <div class="passo">
+            <div class="circulo">1</div>
+            <h3>Envie seus dados básicos pelo formulário abaixo</h3>
+            <p>Envie seus dados básicos como nome, número de CRP, e-mail e telefone através do formulário abaixo.</p>
+          </div>
+          <div class="passo">
+            <div class="circulo">2</div>
+            <h3>Receba o link de inscrição no seu e-mail</h3>
+            <p>Enviaremos para o e-mail do psicólogo um link através do qual o psicólogo vai anexar o seu currículo.</p>
+          </div>
+          <div class="passo">
+            <div class="circulo">3</div>
+            <h3>A Psitto vai analisar o seu CV e retornará por e-mail</h3>
+            <p>A equipe da Mente Aberta irá analisar o seu currículo e retornará em até 7 dias com uma resposta definitiva sobre a sua aprovação.</p>
+          </div>
+        </div>
+    
+        <div class="formulario">
+          <h2>Cadastro</h2>
+          <div class="campo">
+            <label for="nome">Nome completo <span>*</span></label>
+            <input type="text" id="nome" name="nome" placeholder="Informe seu nome completo" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail <span>*</span></label>
+            <input type="email" id="email" name="email" placeholder="Informe seu e-mail" required>
+          </div>
+          <div class="campo">
+            <label for="telefone">Telefone com DDD <span>*</span></label>
+            <input type="text" id="telefone" name="telefone" placeholder="Informe seu telefone com DDD" required>
+          </div>
+          <div class="campo">
+            <label for="crp">Nro. CRP (Exemplo: 09/012345) <span>*</span></label>
+            <input type="text" id="crp" name="crp" placeholder="Informe seu CRP" required>
+          </div>
+          <div class="campo">
+            <label for="conheceu">Como conheceu a Mente Aberta <span>*</span></label>
+            <textarea id="conheceu" name="conheceu" placeholder="Descreva como conheceu a Mente Aberta" required></textarea>
+          </div>
+          <div class="campo">
+            <button type="submit" class="botao-enviar">ENVIAR</button>
+          </div>
+        </div>
+      </div>
+    </body>
+    </html>

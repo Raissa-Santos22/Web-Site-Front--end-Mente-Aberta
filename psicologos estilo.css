@@ -1,28 +1,28 @@
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
-}
-
+}   
 .navbar {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     background-color: #d7e9ed;
-    padding: 10px 20px;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 1000;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-.logotipo{
-    height: 130px;
-    width: 130px;
+.logoo{
+    margin-right: 700px;
+    align-items: left;
+    width: 150px;
+    height: 150px;
 }
-
 /* Logo */
 .navbar .logo a {
     font-size: 1.8em;
@@ -30,11 +30,12 @@
     text-decoration: none;
 }
 
-/* Links de navegação */
 .nav-links {
+    padding-bottom: 10px;
+    padding-right: 30px;
     list-style: none;
     display: flex;
-    gap: 20px; /* Espaçamento entre os itens */
+    gap: 20px;
 }
 
 .nav-links li a {
@@ -45,9 +46,8 @@
     transition: background-color 0.3s ease;
 }
 
-/* Efeito de hover nos links */
 .nav-links li a:hover {
-    background-color: #85a2eb; /* Cor mais escura ao passar o mouse */
+    background-color: #85a2eb; 
     border-radius: 5px;
 }
 
@@ -65,17 +65,16 @@
     border-radius: 5px;
 }
 
-/* Responsividade */
 @media (max-width: 768px) {
     .nav-links {
         position: absolute;
-        top: 60px; /* Coloca os links abaixo do navbar */
+        top: 60px;
         right: 0;
-        background-color: #499750;
+        background-color: #7282aa;
         width: 100%;
         flex-direction: column;
         align-items: center;
-        display: none; /* Esconde os links por padrão */
+        display: none;
         padding: 20px;
     }
 
@@ -84,18 +83,16 @@
         font-size: 1.2em;
     }
 
-    /* Mostrar o menu hamburguer */
     .menu-toggle {
         display: flex;
     }
 
-    /* Exibir links ao clicar no menu hamburguer */
+
     .nav-links.show {
         display: flex;
     }
 }
 
-/* Seção de Candidatura */
 .candidate-se {
     background:#4cbbad;
     text-align: center;
@@ -104,13 +101,13 @@
 .candidate-se h1 {
     color: #C3F6EB;
     font-size: 50px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-.candidate-se h2 {
+.candi h2 {
     color: #C3F6EB;
     font-size: 24px;
-    margin-bottom: 30px;
+    margin-bottom: 40px;
 }
 
 .btn-candidate-se {
@@ -121,6 +118,7 @@
     font-size: 20px;
     border-radius: 5px;
     transition: background-color 0.3s;
+    box-shadow: white;
 }
 
 .btn-candidate-se:hover {
@@ -130,7 +128,7 @@
 .retangulo{
     margin-top: 0px;
     width: 1349px; 
-    height: 20px; 
+    height: 11px; 
     background-color: #28407E; 
     border: none; 
 }
@@ -207,12 +205,11 @@
 .section-text h2 {
     font-size: 25px;
     margin-top: 30px;
-    color: #4cbbad; /* Cor vermelha para o título */
+    color: #4cbbad;
 }
   
-/* Estilo para a seção "Quem somos?" */
 .quem-somos {
-    background-color: #00b19c;  /* Cor de fundo diferente (azul claro) */
+    background-color: #00b19c; 
     padding: 50px 20px;
     text-align: center;
 }
@@ -225,18 +222,18 @@
 
 .quem-somos h2 {
     font-size: 2.2em;
-    color: #C3F6EB;  /* Cor do título */
+    color: #C3F6EB; 
     margin-bottom: 20px;
 }
 
 .quem-somos p {
-    font-size: 1.2em;
+    font-size: 18px;
     color: #C3F6EB;
     margin-bottom: 30px;
 }
 
 .quem-somos .btn {
-    background-color: #28407e;  /* Cor do botão */
+    background-color: #28407e;  
     color: white;
     font-size: 1.1em;
     padding: 12px 25px;
@@ -246,5 +243,184 @@
 }
 
 .quem-somos .btn:hover {
-    background-color: #1d2e4f;  /* Cor do botão quando passar o mouse */
+    background-color: #1d2e4f; 
 }
+
+.tituloo{
+    margin-top: 20px;
+    margin-left: 349px;
+    font-size: 30px;
+}
+
+h1, h2 {
+    margin-left: 10px;
+    color: #2a9d8f;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+h2{
+    margin-left: 30px;
+}
+
+p {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-left: 40px;
+    line-height: 20px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #1faa9a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-top: 40px;
+}
+
+h2 {
+    font-size: 24px;
+
+}
+
+.duvidas-container {
+    padding: 0;
+    margin: 10px;
+    background-color: transparent; 
+    border: none; 
+    width: 100%; 
+    text-align: left; 
+}
+
+.botao-duvida {
+    background-color: transparent;
+    color: #264653;
+    padding: 15px 0; 
+    width: 100%;
+    text-align: left; 
+    font-size: 18px;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid #f0f0f0; 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    transition: color 0.3s ease;
+    margin: 0; 
+}
+
+.botao-duvida:hover {
+    color: #2a9d8f;
+}
+
+.icone {
+    font-size: 24px;
+    margin-right: 10px; 
+}
+
+.resposta-duvida {
+    display: none;
+    padding: 15px;
+    background-color: #f4f4f9;
+    border-left: 3px solid #2a9d8f;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.botao-duvida.active + .resposta-duvida {
+    display: block;
+}
+
+.resposta-duvida {
+    transition: all 0.3s ease;
+}
+
+.como-se-candidatar {
+    text-align: center;
+    padding: 20px;
+    background-color: #00b19c; 
+    color: #fff;
+}
+  
+.como-se-candidatar h2 {
+    margin-bottom: 20px;
+    color: #C3F6EB;
+    font-size: 40px;
+}
+  
+.passos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+  
+.passo {
+    padding: 15px;
+    width: 300px;
+    text-align: center;
+}
+  
+.circulo {
+    width: 50px;
+    height: 50px;
+    background-color: #28407e;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  .passo h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .passo p {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+  
+  .botao {
+    background-color: #28407E;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .botao:hover {
+    background-color: #7282aa;
+  }
+  
+  footer {
+    margin-top: 20px;
+  }
+  
+  footer p {
+    font-size: 14px;
+  }
+  
+  footer input {
+    margin-top: 10px;
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }

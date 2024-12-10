@@ -1,95 +1,244 @@
 body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(#D7E9ED, #4cbba3, #D7E9ED);
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #d7e9ed;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+.navbar .logo a {
+  font-size: 1.8em;
+  color: #28407e;
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px; 
+  padding-right: 50px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #039786;
+  font-size: 1.1em;
+  padding: 8px 15px;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: #85a2eb;
+  border-radius: 5px;
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-toggle .bar {
+  width: 25px;
+  height: 4px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+
+@media (max-width: 768px) {
+  .nav-links {
+      position: absolute;
+      top: 60px;
+      right: 0;
+      background-color: #2a9d8f;
+      width: 100%;
+      flex-direction: column;
+      align-items: center;
+      display: none;
+      padding: 20px;
+  }
+
+  .nav-links li a {
+      padding: 12px;
+      font-size: 1.2em;
+  }
+
+  .menu-toggle {
+      display: flex; 
+  }
+
+  .nav-links.show {
+      display: flex;
+  }
 }
 
 header {
-    background-color: #49b89e;
-    color: #fff;
-    padding: 10px 20px;
-    position: fixed; /* Fixa o cabeçalho no topo da janela */
-    width: 100%; /* Ocupa toda a largura */
-    top: 0; /* Fica no topo da janela */
-    z-index: 1000; /* Garante que fique acima de outros elementos */
-  }
-  
-  nav ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-  }
-  
-  nav ul li {
-    float: left;
-  }
-  
-  nav ul li a {
-    display: block;
-    color: white;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-  }
-  
-  nav ul li a:hover {
-    background-color: #388E7A;
-  }
-  
-  /* Ícone de casa */
-  .fa-home:before {
-    content: "\f015"; 
-    font-family: "Font Awesome 5 Free"; 
-    margin-right: 5px;
-  }
+  background-color: #2a9d8f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
 
 .container {
-    text-align: center;
-    background-color:#00796b;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 80%;
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-h2 {
-    color: #ffffff;
-    margin-bottom: 20px;
+h1{
+  color: whitesmoke;
 }
 
-.checkbox-container {
-    display: flex;
-    align-items: center;
-    margin-bottom: 10px;
+h2{
+  color: #2a9d8f;
 }
 
-input[type="checkbox"] {
-    margin-right: 10px;
+h1 {
+  margin-bottom: 20px;
+  margin-top: 50px;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
-label {
-    color: #ffffff;
+ol {
+  margin-left: 20px;
 }
 
-button {
-    padding: 10px 20px;
-    background-color: #cfeef5;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
-    text-decoration: none;
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
 }
 
-button:hover{
-    background-color: #82ffe2;
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 40px;
+}
+/* Estilos para o Footer */
+.footer {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 115px;
+  background-color: #28407e; /* Fundo azul escuro */
+  color: #fff; /* Texto branco */
+  padding: 40px 20px;
+  margin-left:-20px;
+  margin-bottom: -20px;
+  margin-right: -20px;
+  text-align: center;
 }
 
-button:disabled {
-    background-color: #cccccc;
-    cursor: not-allowed;
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.footer-logo {
+  flex: 1;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+.footer-logo a {
+  font-size: 2em;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-logo p {
+  color:white;
+  font-size: 1.1em;
+  margin-top: 10px;
+}
+
+.footer-links {
+  flex: 1;
+  max-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-links h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #85a2eb; /* Efeito de hover */
+}
+
+.footer-social {
+  flex: 1;
+  max-width: 250px;
+  margin-bottom: 20px;
+}
+
+.footer-social h3 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 1.5em;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #499750; /* Cor quando o ícone é ativado */
+}
+
+.footer-bottom {
+  background-color: #1d2e4f; /* Cor de fundo mais escura para a parte inferior */
+  padding: 10px 0;
+  font-size: 1.2em;
+}
+
+.footer-bottom p {
+  margin: 0;
+  color: #ddd;
 }

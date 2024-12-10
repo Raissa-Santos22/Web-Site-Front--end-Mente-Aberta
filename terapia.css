@@ -1,0 +1,229 @@
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f4f8fc;
+    color: #333;
+    line-height: 1.6;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #0077b6;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #00bfa5;
+    color: #C3F6EB;
+    padding: 60px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 47px;
+    margin-bottom: 10px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: bold;
+}
+
+header .subtitle {
+    color: #C3F6EB;
+    font-size: 1.1em;
+    font-weight: 400;
+}
+
+.retangulo1 {
+    width: 100%;
+    height: 5px;
+    background-color: #28407E;
+    border: none;
+    margin-top: 20px;
+}
+
+.indice  {
+     padding: 20px;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.indice ul {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+
+.indice ul li {
+    text-align: left;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.indice ul li a {
+    color: #28407E;
+    font-size: 1.1em;
+}
+
+.indice ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Seções */
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.secao {
+    padding: 30px;
+    margin-bottom: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.titulo-secao {
+    font-size: 2.2em;
+    font-weight: 600;
+    color: #00796b;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #00bfa5;
+}
+
+p {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.conclui {
+    background-color: #e8f5f4;
+    padding: 40px 0;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.conclui p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.conclui a {
+    color: #00796b;
+    font-weight: 600;
+    font-size: 1.3em;
+}
+
+/* Estilos para o Footer */
+.footer {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 115px;
+    background-color: #28407e; /* Fundo azul escuro */
+    color: #fff; /* Texto branco */
+    padding: 40px 20px;
+    margin-left:-20px;
+    margin-bottom: -20px;
+    margin-right: -20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.footer-logo {
+    flex: 1;
+    max-width: 300px;
+    margin-bottom: 20px;
+}
+
+.footer-logo a {
+    font-size: 2em;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-logo p {
+    color:white;
+    font-size: 1.1em;
+    margin-top: 10px;
+}
+
+.footer-links {
+    flex: 1;
+    max-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-links h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #85a2eb; /* Efeito de hover */
+}
+
+.footer-social {
+    flex: 1;
+    max-width: 250px;
+    margin-bottom: 20px;
+}
+
+.footer-social h3 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.5em;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #499750; /* Cor quando o ícone é ativado */
+}
+
+.footer-bottom {
+    background-color: #1d2e4f; /* Cor de fundo mais escura para a parte inferior */
+    padding: 10px 0;
+    font-size: 1.2em;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #ddd;
+}

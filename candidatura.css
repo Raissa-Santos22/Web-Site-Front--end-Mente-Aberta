@@ -1,0 +1,214 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #d7e9ed;
+    padding: 15px 20px;
+    padding-right: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.logoo{
+    padding-left: -100px;
+    height: 150px;
+    width: 150px;
+}
+/* Logo */
+.navbar .logo a {
+    font-size: 1.8em;
+    color: #28407e;
+    text-decoration: none;
+}
+
+.nav-links {
+    padding-bottom: 20px;
+    padding-right: 100px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #28407e;
+    font-size: 1.1em;
+    padding: 8px 15px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    background-color: #85a2eb; 
+    border-radius: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.menu-toggle .bar {
+    width: 25px;
+    height: 4px;
+    background-color: white;
+    border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 60px;
+        right:0;
+        background-color: #7282aa;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        display: none;
+        padding: 20px;
+    }
+
+    .nav-links li a {
+        padding: 12px;
+        font-size: 1.2em;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+.titulo h1{
+    margin-top: 220px;
+    margin-left: 200px;
+    color: #28407e;
+}
+
+.container {
+    margin-top: 45px;
+    width: 97%;
+    padding: 20px;
+}
+  
+  .passos {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+  
+  .passo {
+    width: 30%;
+    text-align: center;
+    background-color: #C3F6EB;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .circulo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #28407e;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+  }
+  
+  .passo h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .passo p {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .formulario {
+    color: #1d2e4f;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 96%;
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .campo {
+    margin-bottom: 20px;
+  }
+  
+  .campo label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+  
+  .campo input,
+  .campo textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  .campo textarea {
+    height: 100px;
+  }
+  
+  .campo input:focus,
+  .campo textarea:focus {
+    border-color: #1d2e4f;
+    outline: none;
+  }
+  
+  .botao-enviar {
+    background-color: #28407E;
+    color: #fff;
+    font-size: 16px;
+    padding: 15px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .botao-enviar:hover {
+    background-color: #7282aa;
+  }
+  
+  span {
+    color: #7282aa;
+    font-weight: bold;
+  }

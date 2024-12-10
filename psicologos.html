@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seja um Psicólogo da Mente Aberta</title>
+    <link rel="stylesheet" href="psicologos estilo.css">
     <link rel="shortcut icon" href="/Imagens/Cópia de Logo.ico.png" type="image/x-icon">
-    <link rel="stylesheet" href="/psicologos estilo.css">
-    <script src="/psicologos.js" defer></script>
+    <script src="psicologos.js" defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 
 </head>
@@ -15,8 +15,8 @@
     <!-- Navbar -->
     <header>
         <nav class="navbar">
-            <div class="logo">
-                <img class="logotipo" src="/Imagens/log (1).png" alt="LOGOO" srcset="">
+            <div class="logo"></div>
+                <img class="logoo" src="/Imagens/log (1).png" alt="">
             </div>
             <div class="menu-toggle" id="menuToggle">
                 <span class="bar"></span>
@@ -27,23 +27,44 @@
                 <li><a href="/quem somos.html">Quem Somos</a></li>
                 <li><a href="/psicologos.html">Serviços</a></li>
                 <li><a href="/suporte.html">Contato</a></li>
+                <header>
+                  <button id="botao-menu">☰</button>
+                </header>
+              <nav id="menu-lateral" class="fechado">
+                  <button id="fechar-menu">✖</button>
+                  <ul>
+                    <li><a href="/home.html">Home</a></li>
+                    <li><a href="/psicologos.html">Procurar psicólogo</a></li>
+                    <li><a href="/como funciona.html">Como funciona</a></li>
+                    <li><a href="/suporte.html">Contato</a></li>
+                    <li><a href="/artigos.html">Blog</a></li>
+                    <li><a href="/terapia.html">Sobre terapia online</a></li>
+                    <li><a href="/quem somos.html">Quem somos</a></li>
+                    <li><a href="/ajuda.html">Ajuda para...</a></li>
+                    <li><a href="/psicoterpia.html">O que um psicólogo faz?</a></li>
+                  </ul>
+                </nav>
+                <script src="menu.js"></script>
+                <link rel="stylesheet" href="menu estilo.css">
             </ul>
         </nav>
     </header>
 
     <!-- Seção: Quer fazer parte da Mente Aberta? -->
-    <section class="candidate-se" style="background-color:#4cbbad; margin-top: 50px; padding: 120px 20px; color: white;">
+    <section class="candidate-se" style="background-color:#4cbbad; margin-top: 50px; padding: 170px 20px; color: white;">
         <div class="container">
             <h1>Quer fazer parte da Mente Aberta?</h1>
+            <div class="candi">
             <h2>Candidate-se ao processo seletivo agora</h2>
-            <a href="link-para-formulario.html" class="btn-candidate-se">CANDIDATE-SE AGORA</a>
+            </div>
+            <a href="/candidatura.html"class="btn-candidate-se">CANDIDATE-SE AGORA</a>
         </div>
     </section>
     <div class="retangulo"></div>
 
     <section class="section-pacientes">
         <div class="section-icon">
-          <i class="fas fa-users"></i> <!-- Ícone de mais de uma pessoa -->
+          <i class="fas fa-users"></i>
         </div>
         <div class="section-text">
           <h2>A Mente Aberta vai trazer pacientes para você</h2>
@@ -54,7 +75,7 @@
 
       <section class="section-plataforma">
         <div class="section-icon">
-          <i class="fas fa-laptop"></i> <!-- Ícone de laptop -->
+          <i class="fas fa-laptop"></i>
         </div>
         <div class="section-text">
           <h2>Escolha a plataforma de atendimento</h2>
@@ -66,7 +87,7 @@
 
       <section class="section-agenda">
         <div class="section-icon">
-          <i class="fas fa-rocket"></i> <!-- Ícone de foguetinho -->
+          <i class="fas fa-rocket"></i>
         </div>
         <div class="section-text">
           <h2>Esqueça logins para gerenciar sua agenda</h2>
@@ -78,11 +99,241 @@
       <!-- Seção "Quem somos?" -->
 <section class="quem-somos" id="quem-somos">
     <div class="content">
-        <img src="/Imagens/Contato.svg" alt="logotipo">
         <h2>Quem somos?</h2>
         <p>Conheça a equipe, nossa filosofia, nossas metas, compromissos e tudo sobre a Mente Aberta.</p>
         <a href="/quem somos.html" class="btn">Saiba mais</a>
     </div>
-</section>      
+</section>
+
+     <!--Seção "Saiba como funciona"-->
+
+     <div class="tituloo">
+      <h1>Saiba Como Funciona</h1>
+     </div>
+
+  <div class="container-1">
+      <h2>1. Nossa Filosofia</h2>
+      <p>Na Mente Aberta acreditamos que um trabalho com dedicação é a base para que os atendimentos sejam de qualidade e proporcionem o bem-estar que os pacientes merecem. O nosso principal objetivo é oferecer o que os pacientes esperam: acolhimento, empatia e atendimento personalizado. Por isso, quando formamos o nosso time de psicólogos é porque realmente acreditamos que aquele profissional também está de acordo com essa filosofia.</p>
+      <p>Estamos no mercado da Psicologia há anos. Ao longo desses mais de dez anos, trouxemos a experiência de mais de 50.000 mil atendimentos realizados e, por isso, conseguimos perceber exatamente o que os pacientes precisam e esperam de um processo terapêutico (leia-se os detalhes sutis do que eles avaliam para realmente confiarem no trabalho do terapeuta).</p>
+      <p>Pensando nisso, acreditamos que podemos levar esse atendimento personalizado e de qualidade para brasileiros em qualquer lugar do mundo, pois sabemos exatamente o que é necessário para o sucesso de uma terapia. E o sucesso da terapia está ligado diretamente ao sucesso do psicólogo e do paciente.</p>
+      <p>Para se aprofundar e entender melhor sobre a nossa filosofia, visite a página <a href="/quem somos.html">Quem Somos</a>, que estamos explicando com mais detalhes por lá.</p>
+  </div>
+
+  <div class="container-2">
+    <h2>2. Vantagens da Mente Aberta</h2>
+    <p>A Mente Aberta é uma plataforma online que visa atender pacientes de todo o mundo, com facilidade e praticidade na hora de agendar a consulta. E as vantagens não são pensadas apenas para os pacientes, mas também para os psicólogos. Sabemos que não é tão simples montar uma estrutura personalizada para realizar atendimentos psicoterápicos e é um trabalho muito detalhado, minucioso e de anos para se estabelecer no mercado.</p>
+    <p>Por isso, usamos toda a nossa experiência e capacidade para trazer pacientes particulares ao psicólogo, para que o profissional foque somente em seus atendimentos, deixando com a gente toda a parte administrativa e burocrática.</p>
+    <p>Trabalhamos com transparência e por isso temos uma história de tantos anos com a Psicologia, pois acreditamos que quando há confiança, transparência e dedicação os resultados obtidos são sempre positivos.</p>
+</div>
+
+<div class="container-3">
+  <h2>3. Como é para os pacientes?</h2>
+  <p>A Mente Aberta é uma plataforma altamente intuitiva e prática. Pensamos em cada detalhe para que a experiência do paciente ao agendar a sua consulta seja a melhor possível. Da maneira que a plataforma foi construída, qualquer pessoa, de qualquer idade, poderá entender e tirar as dúvidas que surgirem.</p>
+  <p>Alheio à plataforma, temos o atendimento Online das secretárias que estão disponíveis por e-mail, telefone e WhatsApp, treinadas para esclarecer quaisquer dúvidas e converter os potenciais pacientes em pacientes reais e definitivos na agenda do psicólogo.</p>
+</div>
+
+<div class="container-4">
+  <h2>4. Como é para os psicólogos?</h2>
+  <p>O primeiro contato do paciente com a plataforma é feito inteiramente pela Mente Aberta: esclarecimento de dúvidas, recebimento do valor da primeira sessão, repasse desse valor ao psicólogo e agendamentos.</p>
+  <p>A continuidade do tratamento, ou seja, da segunda consulta em diante, pagamentos e pendências deverão ser combinados sempre entre psicólogo e paciente. Além de criar um vínculo maior entre ambos, nos permite maior foco e atenção na captação de novos pacientes.</p>
+</div>
+
+<div class="container-5">
+  <h2>5. Como é o processo entre pacientes e psicólogos?</h2>
+  <p>Até que a primeira consulta aconteça, o contato do paciente será exclusivamente com a Mente Aberta. Essa primeira consulta somente será confirmada após o paciente efetuar o pagamento da sessão, garantindo assim o horário que foi agendado, além de trazer mais segurança ao psicólogo em relação à pagamentos nesse primeiro momento.</p>
+  <p>Nas demais consultas, o psicólogo precisará criar um contato mais estreito com o paciente, e o profissional tem liberdade de passar o seu WhatsApp, e-mail e telefone, para que os próximos contatos sejam agilizados.</p>
+  <p>De qualquer modo, a Mente Aberta estará sempre disponível para gerenciamento de imprevistos e esclarecimento de dúvidas que possam surgir tanto do profissional quanto do paciente.</p>
+</div>
+
+ <!--bagulhete de duvidas-->
+ <div class="duvidas-container">
+  <h2>6. Dúvidas Frequentes</h2>
+  
+  <div class="duvida">
+      <button class="botao-duvida">
+          <span class="icone">+</span> Como posso agendar uma consulta?
+      </button>
+      <div class="resposta-duvida">
+          <p>Você pode agendar sua consulta diretamente pelo nosso site. Basta acessar a área de agendamento, escolher o psicólogo e o horário que mais lhe convém, e pronto! Você receberá uma confirmação por e-mail ou mensagem.</p>
+      </div>
+  </div>
+
+  <div class="duvida">
+      <button class="botao-duvida">
+          <span class="icone">+</span> O que acontece se eu não puder comparecer à consulta?
+      </button>
+      <div class="resposta-duvida">
+          <p>Caso não consiga comparecer, pedimos que avise com antecedência mínima de 24 horas. Assim, conseguimos remarcar sua consulta sem custos adicionais.</p>
+      </div>
+  </div>
+
+  <div class="duvida">
+      <button class="botao-duvida">
+          <span class="icone">+</span> As consultas são apenas online?
+      </button>
+      <div class="resposta-duvida">
+          <p>Não, oferecemos atendimentos tanto presenciais quanto online. Você pode escolher a forma que se adapta melhor à sua rotina e conforto.</p>
+      </div>
+  </div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span>A Mente Aberta é uma plataforma segura?
+  </button>
+  <div class="resposta-duvida">
+      <p>O site é totalmente seguro e criptografado. E como as consultas são realizadas através de aplicativos também criptografados de ponta a ponta como WhatsApp, Zoom, Google Meets, entre outros, o nível de segurança aumenta consideravelmente. Além disso, nenhum dado de paciente ou de consultas realizadas é armazenado no site.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span>Quanto em média os psicólogos cobram por sessão?
+  </button>
+  <div class="resposta-duvida">
+      <p>O valor da consulta é definido pelo próprio psicólogo. Você vai encontrar consultas com valores entre R$ 50 e R$ 400. Os valores também podem ser alterados pelo profissional a qualquer momento, basta solicitar por e-mail ou WhatsApp que o suporte técnico realizará as devidas alterações.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> O paciente pagará as sessões diretamente para a Mente Aberta ou diretamente ao psicólogo?
+  </button>
+  <div class="resposta-duvida">
+      <p>O recebimento por parte do psicólogo e o pagamento da taxa de 15% por atendimento funciona assim:</p>
+
+        <p><strong>Primeira consulta de cada paciente:</strong> a primeira consulta de cada paciente novo será paga pelo paciente diretamente à Mente Aberta, a Mente Aberta  por sua vez, descontará o valor correspondente à taxa de 15% e repassará o valor correspondente a 85% para a conta do psicólogo em até 5 dias úteis contados a partir da realização da primeira consulta. O pagamento será realizado para o PIX do psicólogo;</p>
+        <p><strong>seguintes de cada paciente e enquanto durar o relacionamento do paciente com o psicólogo:</strong>  o paciente pagará as demais consultas (da segunda consulta em diante e enquanto durar o relacionamento do paciente/psicólogo) diretamente ao psicólogo, sendo que o repasse da taxa de 15% será paga pelo psicólogo à Mente Aberta todo dia 10 do mês seguinte à realização das consultas, conforme relatório que será gerado mensalmente pela Mente Aberta e enviado para o psicólogo até o 5º dia útil de cada mês.</p>
+  </div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Como saberei que um paciente agendou sessão comigo?
+  </button>
+  <div class="resposta-duvida">
+      <p>Você receberá notificações sobre os agendamentos. Os agendamentos de pacientes novos acontecerão sempre com base nos horários que o psicólogo disponibilizar em sua agenda, que deverá ser devidamente atualizada junto à Mente Aberta por e-mail ou WhatsApp. A cada paciente novo marcado o psicólogo receberá uma notificação do agendamento por e-mail e SMS.</p>
+      <p>Nesse e-mail constarão os dados do paciente (nome completo, e-mail e telefone) – que são dados informados pelo próprio paciente no ato do agendamento, bem como qual a plataforma de atendimento que o paciente tem preferência: WhatsApp, Skype, Google Meets, entre outros. Caso essa consulta seja cancelada ou remarcada pelo próprio paciente, o psicólogo também será informado através de notificações por e-mail.</p>
+      <P>É fundamental que o psicólogo dê ciência ao e-mail recebido (no local indicado) para que a Mente Aberta entenda que está tudo certo com a sessão e ela será realizada em conformidade com o agendamento do paciente.</P>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Em que momento terei contato diretamente com o paciente?
+  </button>
+  <div class="resposta-duvida">
+    <p>A partir do momento que o paciente agenda a primeira consulta e efetua o pagamento garantindo o horário agendado, o psicólogo receberá por e-mail a informação de agendamento, bem como todos os dados do paciente, como nome completo, telefone para contato e e-mail.</p>
+
+      <p>Inclusive, a Mente Aberta apoia fortemente esse contato direto entre psicólogo e paciente, uma vez que nossa experiência nos mostra que o vínculo é formado de maneira muito mais efetiva quando o paciente se sente próximo do profissional.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Terei Login e Senha para acessar o meu perfil na plataforma para realizar atualizações?
+  </button>
+  <div class="resposta-duvida">
+    <p>A Mente Aberta não disponibiliza Login e Senha para os profissionais realizarem alterações no perfil e/ou agenda. Para fazê-las, é necessário solicitar ao suporte, por e-mail ou WhatsApp, para que as secretárias realizem as devidas atualizações.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Como faço alterações no meu perfil do site?
+  </button>
+  <div class="resposta-duvida">
+    <p>Sempre que precisar fazer alterações em seu perfil (valor, foto, descrição) basta solicitar às secretárias via e-mail ou WhatsApp que elas farão as mudanças o mais brevemente possível.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Eu posso escolher o tempo de duração da minha sessão?
+  </button>
+  <div class="resposta-duvida">
+    <p>Desde o primeiro atendimento as sessões têm uma duração padrão de no mínimo 50 minutos e máximo de 60 minutos. Essa informação também é repassada ao paciente antes de sua primeira sessão, com o intuito de contribuir no planejamento e estratégia do atendimento, evitando possíveis atrasos e imprevistos que possam comprometer o horário dos pacientes seguintes.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Eu posso fazer atualizações na minha agenda a qualquer momento?
+  </button>
+  <div class="resposta-duvida">
+    <p>Sim. O psicólogo possui flexibilidade de horários, podendo fechar e abrir a agenda no momento que quiser. O profissional possui liberdade e facilidade para organizar a vida pessoal e financeira, podendo disponibilizar mais horários na agenda caso queira aumentar seu número de atendimentos.</p>
+   <p>O único cuidado que pedimos é com relação ao paciente que já agendou a consulta antecipadamente, ou seja, que o profissional evite possíveis cancelamentos e remarcações desse paciente, pois o nosso foco é que as expectativas dos pacientes sempre sejam atendidas.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Posso alterar o valor da minha consulta no site?
+  </button>
+  <div class="resposta-duvida">
+    <p>Sim. Você pode alterar o valor da consulta que é divulgado no seu perfil do site a qualquer tempo. Mas recomendamos cautela para não mudar com muita frequência. Basta solicitar a alteração por E-mail ou WhatsApp.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Existe feedback/avaliação dos meus atendimentos?
+  <div class="resposta-duvida">
+    <p>Sim. O sistema solicita automaticamente feedback sobre os atendimentos. Olhamos sempre com muita cautela para os feedbacks uma vez que entendemos que através deles nós podemos fazer melhorias e aumentar ainda mais a qualidade do trabalho que oferecemos – tanto a Mente Aberta quanto o profissional. Todos os feedbacks são repassados ao psicólogo para ciência.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Eu posso disponibilizar quantos horários quiser na agenda?
+  <div class="resposta-duvida">
+    <p>O psicólogo pode disponibilizar até 7 horários por dia na sua agenda, não havendo quantidade de horários mínimos disponíveis.</p>
+  </div>
+</div>
+</div>
+
+<div class="duvida">
+  <button class="botao-duvida">
+      <span class="icone">+</span> Se eu precisar desvincular o meu perfil da Mente Aberta, como devo proceder?
+  <div class="resposta-duvida">
+    <p>Você pode desvincular o seu perfil da plataforma a qualquer momento. Mais detalhes sobre esse procedimento, entre em conato com a Mente Aberta</p>
+  </div>
+</div>
+</div>
+
+<section class="como-se-candidatar">
+  <h2>Como se candidatar</h2>
+
+  <div class="passos">
+    <div class="passo">
+      <div class="circulo">1</div>
+      <h3>Entenda como funciona</h3>
+      <p>Leia atentamente essa página, do item 1 ao 6. Se tudo fizer sentido para você, então vamos ao segundo passo.</p>
+    </div>
+
+    <div class="passo">
+      <div class="circulo">2</div>
+      <h3>Candidate-se</h3>
+      <p>Preencha os seus dados para se candidatar. Sua candidatura será submetida à análise.</p>
+      <a href="/candidatura.html" class="btn-candidate-se">Candidate-se</a>
+    </div>
+
+    <div class="passo">
+      <div class="circulo">3</div>
+      <h3>Comece a atender</h3>
+      <p>Se sua candidatura for aprovada, a Mente Aberta vai criar seu perfil no site e você vai nos informar seus horários disponíveis para agendamento de consultas.</p>
+    </div>
+  </div>
+</section>
 </body>
 </html>
