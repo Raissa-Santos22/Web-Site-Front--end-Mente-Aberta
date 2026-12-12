@@ -90,7 +90,14 @@
 - Navegação simples e intuitiva entre as telas  
 - Seções informativas sobre Psicologia  
 - Calendários interativos para consultas online e presenciais  
-- Design moderno e atrativo  
+- Design moderno e atrativo
+
+## Demonstração do projeto
+
+![Página inicial do projeto](screenshots/login.png)
+![Página inicial do projeto](screenshots/home.png)
+
+
 
 ---
 
