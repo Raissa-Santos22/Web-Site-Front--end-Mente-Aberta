@@ -111,7 +111,9 @@
 ### Soft Skills
 - Trabalho em **equipe** e colaboração  
 - **Gestão de tempo** para entregar funcionalidades  
-- **Comunicação e organização** durante o desenvolvimento  
+- **Comunicação e organização** durante o desenvolvimento
+
+<p class="imagens"><a href="https://br.freepik.com/">Imagens das psicologas utilizadas de freepik </a> </p>
 
 
 
